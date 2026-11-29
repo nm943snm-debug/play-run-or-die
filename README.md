@@ -28,12 +28,15 @@ Currently available keys: Period, Up, Down, Left, Right, A, D, 0, 1, 2, 3, 4, 5,
 
 # announcement
 
-There is some bad news: the web version won't be updated again until October.
+Update 1.0.0.7 Teaser!
+This upcoming version introduces a wealth of new content, including a research system and a variety of objects. It may also feature new maps, a radiation system, and fully fleshed-out nuclear power plant mechanics. Offering approximately 2 hours of gameplay, the features are already designed—stay tuned for the release!
+Research System Preview: The research system consists of 19 distinct projects. It includes factories that produce an item every 2 minutes, aircraft, and tanks. There are even maps set on other planets and a "Great Cosmic Purge" event! Additionally, the map area has been expanded to accommodate all these new elements.
 
 [Online URL](https://play-run-or-die.netlify.app)
 
-
-有個壞消息，網頁版要等到10月才能繼續更新
+更新1.0.0.7預告!
+新版本組將添加大量內容，包括研究系統、各種物件，並可能出現新圖、輻射系統與核電站完善功能，遊玩時長約為2小時，功能已設計完畢，敬請期待發布
+研究系統預告:研究系統由19個項目組成，並且會出現2分鐘一個物件的工廠、飛機坦克、甚至還會出現其他星球地圖、宇宙大清洗，並增加地圖面積已容納各種物件
 
 [線上網址](https://play-run-or-die.netlify.app)
 
